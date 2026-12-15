@@ -5,8 +5,9 @@
 ## Profile
 
 - Current role: Software Engineer → Team Lead & Product Manager (Bonyan ERP), It Plus Programming Solutions, Sep 2023 – present
-- Experience: 3+ years in software, 15+ ERP, education and e-commerce systems delivered for clients in Egypt and Saudi Arabia
-- Stack: Angular (8–21), TypeScript, Next.js, PHP 8, Laravel 12, MySQL, Flutter/Dart, REST, OAuth 2.0, MCP
+- Independent work: sole developer of three live online stores (Rafeeq Books, Sumu, Floréa), Nov 2026 – present
+- Experience: 3+ years in software, 18+ ERP, education and e-commerce systems delivered in Egypt and Saudi Arabia
+- Stack: Angular (8–21), TypeScript, React, Next.js, Inertia.js, PHP 8, Laravel 12, MySQL, Flutter/Dart, REST, OAuth 2.0, MCP
 - Domain: chart of accounts, double-entry general ledger, financial statements, period and year-end closing, fixed assets (IAS 16/36), inventory costing (IAS 2), procure-to-pay with three-way matching, VAT and withholding tax, payroll accruals, multi-tenant SaaS
 - Leadership: team lead, product management, customer feedback and discovery, specs and roadmaps, code review, release management
 - Languages: Arabic (native), English (intermediate)
@@ -14,6 +15,7 @@
 ## Key work
 
 - [Bonyan ERP case study](https://eng-mohamed-elsayedahmed.github.io/portfolio/projects/bonyan-erp.html): multi-tenant SaaS ERP; built its foundation (Loom ERP) from scratch and its bilingual Next.js website (bonyan-erp.com), designed its accounting core, upgraded Angular 8 → 21, built an MCP gateway for AI assistants
+- [Online stores case study](https://eng-mohamed-elsayedahmed.github.io/portfolio/projects/online-stores.html): designed, built and launched [Rafeeq Books](https://rafeeqbooks.com/), [Sumu](https://sumuhijab.com/) (modest wear) and [Floréa](https://floreahandmade.com/) (handmade gifts); Laravel 12, React 19, Inertia.js, MySQL
 - [Ataa mobile case study](https://eng-mohamed-elsayedahmed.github.io/portfolio/projects/ataa-mobile.html): two production Flutter apps (QMS and OPS) for a Saudi education authority
 - [Full portfolio](https://eng-mohamed-elsayedahmed.github.io/portfolio/): all projects, skills and experience (English and Arabic)
 
