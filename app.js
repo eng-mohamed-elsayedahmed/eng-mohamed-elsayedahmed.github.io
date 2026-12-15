@@ -4,8 +4,8 @@
 var AR = {
   'ctl.lang': 'English',
   'ctl.langTitle': 'تبديل اللغة',
-  'name': 'محمد السيد',
-  'nameAlt': 'محمد محمود السيد أحمد',
+  'name': 'محمد محمود',
+  'nameAlt': 'Mohamed Mahmoud',
   'role': 'مهندس برمجيات بدأ مسيرته <b>محاسباً</b>. أطوّر <b>بنيان ERP</b> وصمّمت قلبه المحاسبي بالقيد المزدوج. أعمل بـ<b>Angular</b> و<b>React</b> و<b>PHP/Laravel</b> و<b>Flutter</b>.',
   'cta.portfolio': 'افتح البورتفوليو ←',
   'cta.cv': 'حمّل السيرة الذاتية',
