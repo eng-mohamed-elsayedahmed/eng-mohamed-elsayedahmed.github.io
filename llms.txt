@@ -14,8 +14,11 @@
 
 ## Key work
 
-- [Bonyan ERP case study](https://eng-mohamed-elsayedahmed.github.io/portfolio/projects/bonyan-erp.html): multi-tenant SaaS ERP; built its foundation (Loom ERP) from scratch and its bilingual Next.js website (bonyan-erp.com), designed its accounting core, upgraded Angular 8 → 21, built an MCP gateway for AI assistants
+- [Bonyan ERP case study](https://eng-mohamed-elsayedahmed.github.io/portfolio/projects/bonyan-erp.html): multi-tenant SaaS ERP; built its foundation (Loom ERP) from scratch, designed its accounting core, built its inventory, payroll, CRM and real-estate modules and a large part of its Next.js website (bonyan-erp.com), upgraded Angular 8 → 21, built an MCP gateway for AI assistants
 - [Online stores case study](https://eng-mohamed-elsayedahmed.github.io/portfolio/projects/online-stores.html): designed, built and launched [Rafeeq Books](https://rafeeqbooks.com/), [Sumu](https://sumuhijab.com/) (modest wear) and [Floréa](https://floreahandmade.com/) (handmade gifts); Laravel 12, React 19, Inertia.js, MySQL
+- [Rafeeq Books case study](https://eng-mohamed-elsayedahmed.github.io/portfolio/projects/rafeeq.html): online bookstore, pricing and returns
+- [Sumu case study](https://eng-mohamed-elsayedahmed.github.io/portfolio/projects/sumu.html): modest wear store built around colour
+- [Floréa case study](https://eng-mohamed-elsayedahmed.github.io/portfolio/projects/florea.html): made-to-order gifts store
 - [Ataa mobile case study](https://eng-mohamed-elsayedahmed.github.io/portfolio/projects/ataa-mobile.html): two production Flutter apps (QMS and OPS) for a Saudi education authority
 - [Full portfolio](https://eng-mohamed-elsayedahmed.github.io/portfolio/): all projects, skills and experience (English and Arabic)
 
