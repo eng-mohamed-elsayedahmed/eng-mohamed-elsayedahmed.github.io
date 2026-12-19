@@ -14,7 +14,7 @@
 
 ## Key work
 
-- [Bonyan ERP case study](https://eng-mohamed-elsayedahmed.github.io/portfolio/projects/bonyan-erp.html): multi-tenant SaaS ERP; built its foundation (Loom ERP) from scratch, designed its accounting core, built its inventory, payroll, CRM and real-estate modules and a large part of its Next.js website (bonyan-erp.com), upgraded Angular 8 → 21, built an MCP gateway for AI assistants
+- [Bonyan ERP case study](https://eng-mohamed-elsayedahmed.github.io/portfolio/projects/bonyan-erp.html): multi-tenant SaaS ERP; built its foundation (Loom ERP) from scratch, designed its accounting core, built its purchasing, inventory, CRM, real-estate and HR modules (payroll and an employee self-service portal) and a large part of its Next.js website (bonyan-erp.com), upgraded Angular 8 → 21, built an MCP gateway for AI assistants, now building its mobile app in Flutter
 - [Online stores case study](https://eng-mohamed-elsayedahmed.github.io/portfolio/projects/online-stores.html): designed, built and launched [Rafeeq Books](https://rafeeqbooks.com/), [Sumu](https://sumuhijab.com/) (modest wear) and [Floréa](https://floreahandmade.com/) (handmade gifts); Laravel 12 and MySQL, with React 19 and Inertia.js on Rafeeq and Sumu and a plain JavaScript storefront on Floréa
 - [Rafeeq Books case study](https://eng-mohamed-elsayedahmed.github.io/portfolio/projects/rafeeq.html): online bookstore, pricing and returns
 - [Sumu case study](https://eng-mohamed-elsayedahmed.github.io/portfolio/projects/sumu.html): modest wear store built around colour
