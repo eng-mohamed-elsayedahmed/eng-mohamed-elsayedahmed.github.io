@@ -4,7 +4,7 @@
 
 ## Profile
 
-- Current role: Software Engineer (Bonyan ERP), It Plus Programming Solutions, Sep 2023 – present
+- Current role: Software Engineer, It Plus Programming Solutions, Sep 2023 – present
 - Independent work: sole developer of three live online stores (Rafeeq Books, Sumu, Floréa), Nov 2026 – present
 - Experience: 3+ years in software, 18+ ERP, education and e-commerce systems delivered in Egypt and Saudi Arabia
 - Stack: Angular (8–21), TypeScript, React, Next.js, Inertia.js, PHP 8, Laravel 12, MySQL, Flutter/Dart, REST, OAuth 2.0, MCP
